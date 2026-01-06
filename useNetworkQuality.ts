@@ -311,7 +311,8 @@ export function useNetworkQuality(): UseNetworkQualityResult {
           state: scoreToState(nextScore, offlineLikely),
           rttMs: rttEmaMs != null ? Math.round(rttEmaMs) : rttMs,
           lossPct: lossEmaPct != null ? Number(lossEmaPct.toFixed(2)) : lossPct,
-          availableOutBps: outBpsEma != null ? Math.round(outBpsEma) : availableOutBps,
+          availableOutBps:
+            outBpsEma != null ? Math.round(outBpsEma) : availableOutBps,
           ice: pc1.iceConnectionState,
         });
 
